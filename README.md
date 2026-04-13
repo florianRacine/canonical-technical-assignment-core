@@ -1,9 +1,5 @@
 # Canonical Technical Assignment
 
-GitHub repository: https://github.com/<your-username>/<repo-name>
-
----
-
 ## ex1 — QEMU Linux
 Boot script runs a minimal AMD64 Linux system in QEMU and prints "hello world" at boot.
 
